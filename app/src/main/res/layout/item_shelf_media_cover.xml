@@ -1,0 +1,119 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="@dimen/collapsed_cover_size"
+    android:layout_height="wrap_content"
+    android:clipToPadding="false"
+    android:paddingVertical="4dp">
+
+    <View
+        android:id="@+id/listBg2"
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:layout_marginHorizontal="6dp"
+        android:layout_marginTop="-4dp"
+        android:alpha="0.15"
+        android:background="@drawable/rounded_rectangle_cover"
+        android:backgroundTint="@color/amoled_fg" />
+
+    <View
+        android:id="@+id/listBg1"
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:layout_marginHorizontal="2.5dp"
+        android:layout_marginTop="-2.5dp"
+        android:alpha="0.25"
+        android:background="@drawable/rounded_rectangle_cover"
+        android:backgroundTint="@color/amoled_fg" />
+
+    <!-- Single cover (tracks, albums, artists) -->
+    <ImageView
+        android:id="@+id/cover"
+        android:layout_width="@dimen/collapsed_cover_size"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        android:background="@drawable/rounded_rectangle_cover"
+        android:importantForAccessibility="no"
+        tools:clipToOutline="true"
+        tools:src="@tools:sample/avatars[2]" />
+
+    <!-- 2×2 grid cover for playlists -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/gridCoverContainer"
+        android:layout_width="@dimen/collapsed_cover_size"
+        android:layout_height="@dimen/collapsed_cover_size"
+        android:visibility="gone"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        app:strokeWidth="0dp"
+        app:cardBackgroundColor="#141A2E">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="2"
+            android:rowCount="2">
+
+            <ImageView
+                android:id="@+id/gridCover1"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:padding="0.5dp"
+                android:scaleType="centerCrop"
+                android:importantForAccessibility="no" />
+
+            <ImageView
+                android:id="@+id/gridCover2"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:padding="0.5dp"
+                android:scaleType="centerCrop"
+                android:importantForAccessibility="no" />
+
+            <ImageView
+                android:id="@+id/gridCover3"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:padding="0.5dp"
+                android:scaleType="centerCrop"
+                android:importantForAccessibility="no" />
+
+            <ImageView
+                android:id="@+id/gridCover4"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:padding="0.5dp"
+                android:scaleType="centerCrop"
+                android:importantForAccessibility="no" />
+        </GridLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="bottom"
+        android:layout_margin="4dp"
+        android:alpha="0.66"
+        android:background="@drawable/rounded_rectangle_24dp"
+        android:backgroundTint="?navBackground"
+        android:importantForAccessibility="no"
+        android:padding="4dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_queue_music"
+        app:tint="?attr/colorOnSurface" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/isPlaying"
+        android:visibility="gone"
+        style="@style/SmallNowPlayingButton" />
+
+</FrameLayout>

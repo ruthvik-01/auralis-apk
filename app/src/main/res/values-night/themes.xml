@@ -1,0 +1,6 @@
+<resources>
+    <style name="Default" parent="Base.Theme.Echo">
+        <item name="navBarForeground">@color/dark_primary</item>
+        <item name="navBarBackground">@color/dark_surface_container</item>
+    </style>
+</resources>

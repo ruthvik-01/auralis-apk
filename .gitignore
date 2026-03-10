@@ -1,0 +1,35 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin
+
+# Environment secrets & sensitive config
+.env
+.env.*
+*.env
+firebase.env
+backend/.env
+backend/.env.*
+local.properties
+**/local.properties
+google-services.json
+**/google-services.json
+*service-account*.json
+*.jks
+*.p12
+*.keystore
+*.key
+*.pem
+*.pfx
+signing-key.jks
+
+# Bundled extension APKs
+*.eapk
+*.epak
