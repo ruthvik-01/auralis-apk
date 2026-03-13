@@ -47,14 +47,6 @@ I took that foundation and built on top of it significantly:
 
 ---
 
-## 📸 Screenshots
-
-> Playing screen · Sound Capsule · Search · Library
-
-*(Add screenshots here)*
-
----
-
 ## 🛠️ Building
 
 Auralis is built with Kotlin + Gradle. Requires Android Studio Hedgehog or newer.
